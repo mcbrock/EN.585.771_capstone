@@ -28,7 +28,9 @@ streamlit run ecg_app.py
 
 Then open any browser and type in `http://localhost:8501`
 
-The dataset is automatically downloaded when the application is first launched. A trained model is included, so retraining is not required, but can be done using [this script](models/train_model.py).
+The app takes around 30 seconds to initialize, please be patient. 
+
+A trained model is included, so retraining is not required, but can be done using [this script](models/train_model.py).
 
 ## Application Features
 
