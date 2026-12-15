@@ -3,7 +3,10 @@
 **Author:** Mayalen Brock  
 **Course:** EN.585.771 Biomedical Data Science
 
-**Presentation and Demo:** [Watch Video](media/Capstone_demo.mp4)
+**Presentation and Demo:** 
+[Watch Presentation](media/Capstone_presentation.mp4)
+[Watch Demo Video](media/Capstone_demo.mp4)
+[Presentation Slides](media/capstone_powerpoint.pptx)
 
 ## Project Overview
 
