@@ -22,7 +22,7 @@ cd EN.585.771_capstone
 python3 -m venv capstone_venv
 source capstone_venv/bin/activate
 pip install -r requirements.txt
-unzip data/mit-bih-arrhythmia-database-1.0.0.zip
+unzip data/mit-bih-arrhythmia-database-1.0.0.zip -d data/
 streamlit run ecg_app.py
 ```
 

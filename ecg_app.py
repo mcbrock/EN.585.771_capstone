@@ -3,28 +3,34 @@ Script Purpose: The entrypoint in the app
 Author: Mayalen Brock
 '''
 
-import wfdb
-import numpy as np
 import streamlit as st
-from pathlib import Path
-import os
-
-from styles.style import change_style
-
-from app_pages.ecg_explorer_page import ecg_explorer
-from app_pages.arrhythmia_analysis_page import arrhythmia_analysis
-from app_pages.arrhythmia_prediction_page import arrhythmia_prediction
-
-from data.data_loader import download_dataset
 
 # have a wide layout
 st.set_page_config(page_title="ECG Analysis",layout="wide")
 
 st.title("ECG Analysis")
 
+
+# have initialization message
+with st.spinner("Initializing application. Please wait...", show_time=True):
+    import wfdb
+    import numpy as np
+    from pathlib import Path
+    import os
+
+    from styles.style import change_style
+
+    from app_pages.ecg_explorer_page import ecg_explorer
+    from app_pages.arrhythmia_analysis_page import arrhythmia_analysis
+    from app_pages.arrhythmia_prediction_page import arrhythmia_prediction
+
+    from data.data_loader import download_dataset
+
+
 try:
     # download the data
-    data_folder = download_dataset()
+    with st.spinner("Preparing ECG dataset...", show_time=True):
+        data_folder = download_dataset()
 
 except RuntimeError as error:
     st.error(str(error))
